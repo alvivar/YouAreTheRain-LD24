@@ -1,4 +1,40 @@
+# Unity caches and local editor state
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/UserSettings/
+/UnityGenerated/
+/UnityVS/
+
+# Player builds (including legacy Unity Web Player)
+/[Bb]uild/
+/[Bb]uilds/
+/*_Data/
+/*.unity3d
+/*.webplayer
+/UnityPlayer.log
+/Editor.log
+
+# Unity-generated IDE files (C#, Boo and UnityScript)
+/*.csproj
+/*.booproj
+/*.unityproj
+/*.sln
+/*.slnx
+/*.userprefs
+/*.pidb
+/*.pidb.meta
+/*.suo
+/*.user
+/*.userosscache
+/*.sln.docstates
+/*.sln.DotSettings.user
+/.vs/
+/.vscode/
+/.idea/
+
+# OS metadata
 .DS_Store
-Library/
-Temp/
-*.pidb
+Thumbs.db
+Desktop.ini
